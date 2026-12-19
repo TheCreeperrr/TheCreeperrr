@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFD700,50:FFA116,100:FF6A00&height=4&section=header" width="100%" alt="" />
-
 <h1 align="center"> Hey there, I'm Sparsh 👋 </h1>
 
 <h3 align="center"> Second-year student under Artificial Intelligence and Machine Learning. <br> I do competitive programming, build things and am getting into open source. </h3>
