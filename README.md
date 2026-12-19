@@ -4,8 +4,8 @@
 
 ## What I'm up to
  
-- Competitive programming: Codeforces [Sparsh.V](https://codeforces.com/profile/Sparsh.V), [1546 / Specialist]
-- Open Source: Merged PRs at [napari](https://github.com/napari/napari), [cpeditor](https://github.com/napari/napari), [kornia](https://github.com/kornia/kornia) (Looking towards contributing more!)
+- Competitive programming: Codeforces [Sparsh.V](https://codeforces.com/profile/Sparsh.V) (1546 / Specialist)
+- Open Source: Merged PRs at [napari](https://github.com/napari/napari), [cpeditor](https://github.com/napari/napari), [kornia](https://github.com/kornia/kornia) and more (Looking towards contributing more!)
 
 ## Languages and Tools
 <p align="left">
