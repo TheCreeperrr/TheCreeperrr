@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:FFA116,100:0d1117&height=3&section=header" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFD700,50:FFA116,100:FF6A00&height=4&section=header" width="100%" alt="" />
 
 <h1 align="center"> Hey there, I'm Sparsh 👋 </h1>
 
@@ -19,7 +19,7 @@
 <a href="https://codeforces.com/profile/Sparsh.V"><img src="https://codeforces.org/s/0/favicon-32x32.png" alt="Codeforces" height="36" /></a>
 <a href="https://leetcode.com/u/whlUQaw7p2/"><img src="https://www.google.com/s2/favicons?domain=leetcode.com&sz=64" alt="LeetCode" height="36" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:FFA116,100:0d1117&height=3&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFD700,50:FFA116,100:FF6A00&height=4&section=footer" width="100%" alt="" />
 
 <!--
 **TheCreeperrr/TheCreeperrr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
